@@ -84,12 +84,6 @@ No data files are stored in the repository. The notebooks build small datasets i
 use datasets bundled with scikit-learn (Iris, Diabetes), or download a CSV when the cell
 runs, so those cells need an internet connection:
 
-| Dataset | Used in | Source |
-|---|---|---|
-| Titanic (Kaggle training set) | 6th ML Exp 4, 5, 6, 9; 6th DA Exp 3 to 7 | [justmarkham/pandas-videos](https://github.com/justmarkham/pandas-videos/tree/master/data) |
-| Alcohol consumption by country | 6th DA Exp 7, 8 | [justmarkham/pandas-videos](https://github.com/justmarkham/pandas-videos/tree/master/data) |
-| Adult census income | 6th ML Exp 7 | OpenML (direct CSV link in the notebook) |
-
 ## Tested with
 
 The cells changed in the latest update were re-run on Python 3.13 with scikit-learn 1.10
